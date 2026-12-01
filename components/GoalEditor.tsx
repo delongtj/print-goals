@@ -6,6 +6,7 @@ import PrintView from './PrintView'
 import CategorySection from './CategorySection'
 import { DEFAULT_CATEGORIES } from '@/lib/categories'
 import type { Goal, GoalList } from '@/lib/types'
+import BrandLoader from './BrandLoader'
 
 interface Props {
   goalList: GoalList
@@ -50,7 +51,7 @@ export default function GoalEditor({ goalList, onBack }: Props) {
   }, {} as Record<string, Goal[]>)
 
   if (loading) {
-    return <div className="text-center py-8">Loading goals...</div>
+    return <BrandLoader label="Loading goals" className="py-12" />
   }
 
   return (

@@ -7,6 +7,7 @@ import GoalListManager from '@/components/GoalListManager'
 import GoalEditor from '@/components/GoalEditor'
 import type { User } from '@supabase/supabase-js'
 import type { GoalList } from '@/lib/types'
+import BrandLoader from '@/components/BrandLoader'
 
 export default function AppPage() {
   const [user, setUser] = useState<User | null>(null)
@@ -35,9 +36,7 @@ export default function AppPage() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
-        <div className="text-xl">Loading...</div>
-      </div>
+      <BrandLoader label="Loading your account" className="min-h-screen bg-gray-50" />
     )
   }
 

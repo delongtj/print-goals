@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { getGoalLists, createGoalList, updateGoalList, deleteGoalList } from '@/lib/goals'
 import type { GoalList } from '@/lib/types'
 import type { User } from '@supabase/supabase-js'
+import BrandLoader from './BrandLoader'
 
 interface Props {
   user: User
@@ -69,7 +70,7 @@ export default function GoalListManager({ user, onSelectGoalList }: Props) {
   }
 
   if (loading) {
-    return <div className="text-center py-8">Loading your goal lists...</div>
+    return <BrandLoader label="Loading your goal lists" className="py-12" />
   }
 
   return (

@@ -46,7 +46,10 @@ export default function Home() {
         <div className="grid md:grid-cols-3 gap-8 mb-16">
           <div className="text-center">
             <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center bg-gray-100 rounded-lg">
-              <span className="text-2xl">📝</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="w-7 h-7 text-neutral-700">
+                <path d="M13.5 3.75H6.75A1.75 1.75 0 0 0 5 5.5v13A1.75 1.75 0 0 0 6.75 20.25h10.5A1.75 1.75 0 0 0 19 18.5V9.25z" />
+                <path d="M13.5 3.75v5.5H19M8.5 13h7M8.5 16.5h7" />
+              </svg>
             </div>
             <h3 className="text-xl font-semibold mb-2">Beautiful Goal Lists</h3>
             <p className="text-gray-600">
@@ -55,7 +58,10 @@ export default function Home() {
           </div>
           <div className="text-center">
             <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center bg-gray-100 rounded-lg">
-              <span className="text-2xl">🖨️</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="w-7 h-7 text-neutral-700">
+                <path d="M7 8V3.75h10V8M7 17H5.75A1.75 1.75 0 0 1 4 15.25v-5.5A1.75 1.75 0 0 1 5.75 8h12.5A1.75 1.75 0 0 1 20 9.75v5.5A1.75 1.75 0 0 1 18.25 17H17" />
+                <path d="M7 14.25h10v6H7zM16.5 11.25h.01" />
+              </svg>
             </div>
             <h3 className="text-xl font-semibold mb-2">Always Visible</h3>
             <p className="text-gray-600">
@@ -64,7 +70,10 @@ export default function Home() {
           </div>
           <div className="text-center">
             <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center bg-gray-100 rounded-lg">
-              <span className="text-2xl">✅</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="w-7 h-7 text-neutral-700">
+                <path d="M4.75 19.25h14.5M6.75 16V11.5M11.75 16V7.75M16.75 16v-6" />
+                <path d="m15.25 4.75 1.5 1.5 3-3" />
+              </svg>
             </div>
             <h3 className="text-xl font-semibold mb-2">Visual Progress</h3>
             <p className="text-gray-600">
