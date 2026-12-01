@@ -51,7 +51,7 @@ export default function GoalEditor({ goalList, onBack }: Props) {
   }, {} as Record<string, Goal[]>)
 
   if (loading) {
-    return <BrandLoader label="Loading goals" className="min-h-[calc(100vh-4rem)]" />
+    return <BrandLoader label="Loading goals" className="min-h-[calc(100vh-4rem)] -translate-y-8" />
   }
 
   return (
