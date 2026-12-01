@@ -70,7 +70,7 @@ export default function GoalListManager({ user, onSelectGoalList }: Props) {
   }
 
   if (loading) {
-    return <BrandLoader label="Loading your goal lists" className="py-12" />
+    return <BrandLoader label="Loading your goal lists" className="min-h-[calc(100vh-16rem)]" />
   }
 
   return (
